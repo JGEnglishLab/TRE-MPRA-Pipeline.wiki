@@ -1,4 +1,4 @@
-### Flags TMP_empirical.py 
+# Flags TMP_empirical.py 
 
 #### -r --run-name
 * Used to specify the name of the run
@@ -74,7 +74,7 @@ ATGTTAGTGAGTGTGCGAAGTAGG
 - Sometimes you may not keep the DNA fastq files in the same location that your RNA fastq files
 - Use this flag to specify the path to the directory containing the fastq files for your DNA samples
 
-### Flags TMP_comparative.py 
+# Flags TMP_comparative.py 
 
 #### -p --pairwise_tsv
 - Used to specify a path to a tsv file containg pairwise comparisons
