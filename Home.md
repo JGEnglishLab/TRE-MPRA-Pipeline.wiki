@@ -4,7 +4,7 @@ TRE massively parallel reporter assay pipeline (TMP) was designed to allow users
 
 # Workflow 
 
-The general work flow of TMP is as follows. For each of your runs, you will run TMP_empirical.py. This will generate the alpha results for all of the treatment typs of that particular run. After running TMP_empirical.py for each of your runs, run TMP_comparative.py to create and run comparisons. TMP_comparative.py allows you to run pairwise comparisons (a baseline vs. a stimulated treatement) and multivareate comparisons (more than 2 treatmens). The results from the comparisons will be found in the multi_comparitive_results/ and pairwise_comparitive_results/ directories.
+The general workflow of TMP is as follows. For each of your runs, you will run TMP_empirical.py. This will generate the alpha results for all of the treatment types of that particular run. After running TMP_empirical.py for each of your runs, run TMP_comparative.py to create and run comparisons. TMP_comparative.py allows you to run pairwise comparisons (a baseline vs. a stimulated treatment) and multivariate comparisons (more than 2 treatments). 
 
 
 [Here are instructions for setting up TMP and required dependencies](https://github.com/JGEnglishLab/TMP/wiki/Set-up)
