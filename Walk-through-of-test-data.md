@@ -1,6 +1,6 @@
 If you would like to run through TMP using some test data download and unzip the test_data.gz file.
 
-# Explanation of files
+# Explanation of input files
 
 > test_data
 > > run1_dna
@@ -54,5 +54,49 @@ These two files would not be paired because even though they are read1 and read2
 
 It is ok if your file names do not follow all the same conventions.
 
-However, _**it is very important to note**_, all of your fastq files must contain an `R` followed directly by a `1` or `2`. If they do not, TMP will not be able to detect your fastq files, as it automatically tries to look for paired files.
+> However, _**it is very important to note**_, all of your fastq files must contain an `R` followed directly by a `1` or `2`. If they do not, TMP will not be able to detect your fastq files, as it automatically tries to look for paired files.
+
+## spike-ins.txt
+This file contains the sequences of the spike-ins. There should be 1 sequence per line only containing ATGC characters.
+```
+TAAATATGCCTCAGCACCCTGCTG
+AAGACGCGTCACAGACTTATAGAC
+CGGAGACACTTAATAGCCTCTAAC
+ATGTTAGTGAGTGTGCGAAGTAGG
+```
+## run1.tsv
+This tsv contains all the sample numbers and sample names paired together. _***It is important to note***_ that your DNA sample numbers must be labeled as `DNA` even if there are multiple DNA samples. 
+```
+1	Serum Free
+2	Serum Free
+3	Serum Free
+5	FBS
+6	FBS
+8	Dexamethasone
+42	DNA
+43	DNA
+```
+## run1_dna_map.tsv
+This tsv is only needed if multiple DNA samples are present. It is used to map which DNA samples correspond to which RNA samples. In this example, DNA sample 42 corresponds to RNA sample 8. Sample 43, corresponds to the remaining. In the tsv, the first column contains the DNA sample numbers, and the second column contains the corresponding RNA sample numbers. 
+```
+43	1
+43	2
+43	3
+43	5
+43	5
+42	8
+```
+
+# Running TMP_emperical.py
+
+To run TMP_emperical.py start by making sure that you have all the [dependencies](https://github.com/JGEnglishLab/TMP/wiki/Set-up) installed and the conda environment activated.
+
+`python TMP_empirical.py -r run1 -s test_data/spike-ins.txt -p test_data/run1_rna -d test_data/run1_dna -t test_data/run1.tsv -dt test_data/run1_dna_map.tsv`
+
+See [here](https://github.com/JGEnglishLab/TMP/wiki/Flags-TMP_empirical.py) for a more comprehensive look at the flags used.
+
+# Running TMP_comparative.py
+
+# Explanation of output files
+
 
