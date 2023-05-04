@@ -87,6 +87,24 @@ This tsv is only needed if multiple DNA samples are present. It is used to map w
 42	8
 ```
 
+## multi_comparisons.tsv
+This tsv is used to specify the multivariate comparisons for TMP_comparative.py. In this case, there is only one multivariate comparison, Dexamethasone vs. Serum Free vs. FBS. If we had more multivariate comparisons that we wanted to make, we would add them to the tsv with a new id.
+```
+id	treatment	run
+1	Dexamethasone	run1
+1	Serum Free	run1
+1	FBS	run1
+```
+
+## pairwise_comparisons.tsv
+This tsv is used to specify the pairwise comparisons for TMP_comparative.py. 
+
+```
+id	base_treatment	stim_treatment	base_run	stim_run
+1	Serum Free	FBS	run1	run1
+2	Serum Free	Dexamethasone	run1	run1
+```
+
 # Running TMP_emperical.py
 
 To run TMP_emperical.py start by making sure that you have all the [dependencies](https://github.com/JGEnglishLab/TMP/wiki/Set-up) installed and the conda environment activated.
@@ -96,6 +114,8 @@ To run TMP_emperical.py start by making sure that you have all the [dependencies
 Note that if all of your fastq files were in the same directory, you would not use the -d flag. The -d flag is only used if you happen to have separate directories for holding your RNA fastq and DNA fastq files.
 
 See [here](https://github.com/JGEnglishLab/TMP/wiki/Flags-TMP_empirical.py) for a more comprehensive look at the flags used.
+
+When this command is run, a new directory named `run1/` will be created in the `runs/` directory. This directory will include; a Snakemake file that will run the whole pipeline, all of the intermediate files used in the pipeline, and the output files. (see Explanation of output files)
 
 # Running TMP_comparative.py
 
