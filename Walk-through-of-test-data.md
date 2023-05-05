@@ -119,6 +119,35 @@ When this command is run, a new directory named `run1/` will be created in the `
 
 # Running TMP_comparative.py
 
+When running TMP_comparative.py you can either create the tsv files yourself ahead of time, or TMP_comparative.py will prompt you to create them interactively. Either way, you must wait for TMP_emperical.py to finish before using TMP_comparative.py.
+
+If you decide to enter the comparisons manually, you will be given a prompt like this for creating pairwise comparisons.
+
+```
+id	treatment	run
+1	Dexamethasone	run1
+2	Serum Free	run1
+3	FBS	run1
+***********************************
+***********************************
+***********************************
+Now, enter the pairwise comparisons that you want to make
+Enter the numbers corresponding to the treatments you want to compare
+The first treatment entered will be the base, the second with be the stimulated condition
+Seperate the two numbers with a comma e.g. "1,2"
+Enter "done" when finished
+Enter "menu" to see list again
+
+
+Enter pairwise comparison starting with basal treatment e.g. "1,3" (Type "done" after entering all comparisons):
+```
+So in this case, if you wanted to compare Serum Free against FBS (with Serum Free as the baseline) you would enter `2,3`. Once you are done entering comparisons you would enter `done`.
+
+You will see a similar prompt if you choose to also create multivariate comparisons interactively. 
+
+If you create your comparisons interactively, they will automatically start running as soon as you finish entering them. Additionally, your comparisons multivariate and pairwise comparisons will be automatically stored in the `entered_multi_comparisons/` and `entered_pairwise_comparisons/` for your convenience in remembering which comparisons you have run.
+ 
+
 # Explanation of output files
 
 
