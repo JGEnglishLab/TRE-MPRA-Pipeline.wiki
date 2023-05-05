@@ -146,6 +146,12 @@ So in this case, if you wanted to compare Serum Free against FBS (with Serum Fre
 You will see a similar prompt if you choose to also create multivariate comparisons interactively. 
 
 If you create your comparisons interactively, they will automatically start running as soon as you finish entering them. Additionally, your comparisons multivariate and pairwise comparisons will be automatically stored in the `entered_multi_comparisons/` and `entered_pairwise_comparisons/` for your convenience in remembering which comparisons you have run.
+
+If you created the tsv comparisons beforehand, like with pairwise_comparisons.tsv and multi_comparisons.tsv, you can run TMP_comparative.py with flags to point to the comparison tsvs. The command would look like this.
+
+`python TMP_comparative.py -p test_data/pairwise_comparisons.tsv -m test_data/multi_comparisons.tsv`
+
+Once you run TMP_comparative.py the output files will be written to the `multi_results/` and `pairwise_results/` directories.
  
 
 # Explanation of output files
