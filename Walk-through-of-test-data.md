@@ -160,11 +160,21 @@ Once you run TMP_comparative.py the output files will be written to the `multi_r
 
 Each time you TMP_emperical.py a new directory will be created in the `runs/` directory. The name of the new directory will be the name of the run, which can be specified with the `-r` flag. This new directory will contain intermediate files used for the pipeline and output files. Most of these files will be described in depth in the [in-depth explanation of the pipeline](https://github.com/JGEnglishLab/TRE-MPRA-Pipeline/wiki/In-Depth-Explanation-of-Pipeline). The main output is the `empirical_results.csv` file. 
 
-This file contains several columns.
+The first two columns of `empirical_results.csv` will be the following
 * `architecture` 
-* * The Name of the architecture
-* * Architecture names follow this pattern
-* * {TRE_name}-{TRE_variant_number}:{a unique id}, {Period}, {Spacer}, {Promoter}
-* * For example ALX3-1:224, 1, set1, minCM
+  * The name of the architecture
+  * Architecture names follow this pattern
+  * {TRE_name}-{TRE_variant_number}:{a unique id}, {Period}, {Spacer}, {Promoter}
+  * For example ALX3-1:224, 1, set1, minCMV
+* `controls`
+  * A boolean stating if the architecture is a control or not.
+
+After the first two columns, there will be one of each of the following columns for each of the treatments of your run.
+* `mad.score_{treatment name}`
+* `pval.empirical_{treatment name}`
+* `pval.mad_{treatment name}`
+* `pval.zscore_{treatment name}`
+* `zscore_{treat name}`
+
 
 
