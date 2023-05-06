@@ -25,7 +25,7 @@ If you would like to run through TMP using some test data download and unzip the
 
 ## Fastq files in run1_rna and run1_dna
 
-Note that these are raw fastq files after demultiplexing. It is not necessary to split RNA and DNA fastq files into separate directories. Either option (having all fastq files in 1 directory, or splitting into a DNA and RNA directory) is perfectly fine, and both make sense depending on the needs of the user. 
+Note that these are raw fastq files after demultiplexing. It is not necessary to split RNA and DNA fastq files into separate directories. Either option (having all fastq files in 1 directory, or splitting DNA and RNA fastq files into separate directories) is perfectly fine, and both make sense depending on the needs of the user. 
 
 ### Sample numbers
 The sample number can be seen in each file here `_S{}_`. TMP will automatically look for a number following `S` to detect a sample number. If your files have a different format, for example, `run1_220722_A00421_0459_AHH3JFDRX2_sample42_L002_R1_001.fastq.gz` you would need to use the `-sr` flag to specify a new regex pattern to detect sample numbers from file names. For example, using `-sr sample` would automatically detect 42 as the sample number for the file `run1_220722_A00421_0459_AHH3JFDRX2_sample42_L002_R1_001.fastq.gz`
