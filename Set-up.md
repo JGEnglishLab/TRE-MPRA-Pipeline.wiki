@@ -6,7 +6,7 @@ TMP has a few dependencies required to run. If you do not want to download these
 
 
 * [Miniconda](https://docs.conda.io/en/latest/miniconda.html)
-  * Miniconda will be used to download Starcode and Trim-Galore
+  * Miniconda will be used to download Starcode, Trim-Galore, and Snakemake
   * (See set up section for more details on setting up a conda environment)
 * [Starcode](https://anaconda.org/bioconda/starcode) (starcode-v1.4 2021-09-22)
 * [Trim-galore](https://anaconda.org/bioconda/trim-galore) (version 0.6.10)
@@ -39,3 +39,4 @@ TMP has a few dependencies required to run. If you do not want to download these
     * `conda install python=3.9.7`
     * `conda install -c bioconda trim-galore`
     * `conda install -c bioconda starcode`
+    * `conda install -c bioconda snakemake`
