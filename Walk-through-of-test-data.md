@@ -167,7 +167,7 @@ The first two columns of `empirical_results.csv` will be the following
   * {TRE_name}-{TRE_variant_number}:{a unique id}, {Period}, {Spacer}, {Promoter}
   * For example ALX3-1:224, 1, set1, minCMV
 * `controls`
-  * A boolean stating if the architecture is a control or not.
+  * A boolean stating if the architecture is a negative control or not.
 
 After the first two columns, there will be one of each of the following columns for each of the treatments of your run.
 * `mad.score_{treatment name}`
