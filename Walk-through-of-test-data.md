@@ -109,7 +109,7 @@ id	base_treatment	stim_treatment	base_run	stim_run
 
 To run TMP_emperical.py start by making sure that you have all the [dependencies](https://github.com/JGEnglishLab/TMP/wiki/Set-up) installed and the conda environment activated.
 
-`python TMP_empirical.py -r run1 -s test_data/spike-ins.txt -p test_data/run1_rna -d test_data/run1_dna -t test_data/run1.tsv -dt test_data/run1_dna_map.tsv`
+`python TMP_empirical.py -r run1 -p test_data/input/run1_rna -d test_data/input/run1_dna -t test_data/input/run1.tsv -dt test_data/input/run1_dna_map.tsv`
 
 Note that if all of your fastq files were in the same directory, you would not use the -d flag. The -d flag is only used if you happen to have separate directories for holding your RNA fastq and DNA fastq files.
 
