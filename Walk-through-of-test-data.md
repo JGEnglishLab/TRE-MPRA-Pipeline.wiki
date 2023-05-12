@@ -56,14 +56,6 @@ It is ok if your file names do not follow all the same conventions.
 
 > However, _**it is very important to note**_, all of your fastq files must contain an `R` followed directly by a `1` or `2`. If they do not, TMP will not be able to detect your fastq files, as it automatically tries to look for paired files.
 
-## spike-ins.txt
-This file contains the sequences of the spike-ins. There should be 1 sequence per line only containing ATGC characters.
-```
-TAAATATGCCTCAGCACCCTGCTG
-AAGACGCGTCACAGACTTATAGAC
-CGGAGACACTTAATAGCCTCTAAC
-ATGTTAGTGAGTGTGCGAAGTAGG
-```
 ## run1.tsv
 This tsv contains all the sample numbers and sample names paired together. _***It is important to note***_ that your DNA sample numbers must be labeled as `DNA` even if there are multiple DNA samples. 
 ```
