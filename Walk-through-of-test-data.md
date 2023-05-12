@@ -149,7 +149,7 @@ If you create your comparisons interactively, they will automatically start runn
 
 If you created the tsv comparisons beforehand, like with pairwise_comparisons.tsv and multi_comparisons.tsv, you can run TMP_comparative.py with flags to point to the comparison tsvs. The command would look like this.
 
-`python TMP_comparative.py -p test_data/pairwise_comparisons.tsv -m test_data/multi_comparisons.tsv`
+`python TMP_comparative.py -p test_data/input/pairwise_comparisons.tsv -m test_data/input/multi_comparisons.tsv`
 
 Once you run TMP_comparative.py the output files will be written to the `multi_results/` and `pairwise_results/` directories.
  
