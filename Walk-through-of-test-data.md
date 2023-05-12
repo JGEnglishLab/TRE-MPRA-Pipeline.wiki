@@ -168,5 +168,45 @@ After the first two columns, there will be one of each of the following columns 
 * `pval.zscore_{treatment name}`
 * `zscore_{treat name}`
 
+## TMP_comparative.py output
+
+When you run TMP_comparative.py the results will be stored in the `multi_results` and `comparative_results` directories. Each comparison will create two output files. The first one contains the results of the comparison, the second contains a list of architectures that were not present in the comparison. 
+
+The file names for pairwise files will be in this format `{Basal Treatment}-{Basal Run}__{Stimulated Treatment}-{Stimulated Run}.csv`
+The file names for multivareate files will be in this format `{Treatment 1}-{Run 1}__{Treatment 2}-{Run 2}__{Treatment 3}-{Run 3}{...etc}.csv` 
+
+The corresponding files that indicate which architectures were missing will be the same as the files above with but with `__missing_architectures.csv` as the end of the file name. 
+
+
+The columns of the pairwise results will be the following
+* `statistic`
+* `pval`
+* `fdr`
+* `df.test`
+* `df.dna`
+* `df.rna.full`
+* `df.rna.red`
+* `logFC`
+* `architecture` 
+  * The name of the architecture
+  * Architecture names follow this pattern
+  * {TRE_name}-{TRE_variant_number}:{a unique id}, {Period}, {Spacer}, {Promoter}
+  * For example ALX3-1:224, 1, set1, minCMV
+
+
+The columns of the multivariate results will be the following
+* `statistic`
+* `pval`
+* `fdr`
+* `df.test`
+* `df.dna`
+* `df.rna.full`
+* `df.rna.red`
+* `architecture` 
+  * The name of the architecture
+  * Architecture names follow this pattern
+  * {TRE_name}-{TRE_variant_number}:{a unique id}, {Period}, {Spacer}, {Promoter}
+  * For example ALX3-1:224, 1, set1, minCMV
+
 
 
