@@ -11,7 +11,7 @@ The general workflow of TMP is as follows. For each of your runs, you will run T
 
 We recommend running the test data to make sure you have set everything up correctly. See the following [walk-through](https://github.com/JGEnglishLab/TRE-MPRA-Pipeline/wiki/Walk-through-of-test-data) for details.
 
-Here you can find the [details of the pipeline]() and the [flags for TMP_empirical.py](https://github.com/JGEnglishLab/TMP/wiki/Flags-TMP_empirical.py) and the [flags for TMP_comparative.py](https://github.com/JGEnglishLab/TMP/wiki/Flags-TMP_comparative.py)
+Here you can find an [in depth explanation of the pipeline]() and the [flags for TMP_empirical.py](https://github.com/JGEnglishLab/TMP/wiki/Flags-TMP_empirical.py) and the [flags for TMP_comparative.py](https://github.com/JGEnglishLab/TMP/wiki/Flags-TMP_comparative.py)
 
 
 
