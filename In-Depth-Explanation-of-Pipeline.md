@@ -18,8 +18,8 @@ It loops through all of the files that will later be joined and trims them using
 ### input: fastqs_trimmed.txt
 Also uses a csv file names `joined_files/matching_names.csv` created by TMP_empirical.py. This file contains the names that will be used for joined files.
 ### output: fastqs_joined.txt
-This is an empty text file to tell Snakemake that this step is complete
-Also creates a directory called `un_files`. This contains files that have the un-joined reads from read 1 and read2.
+This is an empty text file to tell Snakemake that this step is complete.\
+Also creates a directory called `un_files`. This contains files that have the un-joined reads from read 1 and read2.\
 Also creates a csv file named `joined_files/merge_stats.csv`. This file contains the number of reads that were joined and the number of reads that were not joined from read 1 and read 2. 
 ### script: fastq_join_SM.py
 
