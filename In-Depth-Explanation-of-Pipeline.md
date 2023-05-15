@@ -22,6 +22,7 @@ This is an empty text file to tell Snakemake that this step is complete.\
 Also creates a directory called `un_files`. This contains files that have the un-joined reads from read 1 and read2.\
 Also creates a csv file named `joined_files/merge_stats.csv`. This file contains the number of reads that were joined and the number of reads that were not joined from read 1 and read 2. 
 ### script: fastq_join_SM.py
+Loops through files that need to be joined and joins them. The joined files are written in the `joined_files` directory.
 
 
 ## count_barcodes
