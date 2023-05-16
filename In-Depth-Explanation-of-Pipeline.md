@@ -53,17 +53,23 @@ Runs starcode on all of the tsv files to cluster barcodes with a Levenshtein dis
 Parses each of the starcode files. 
 The columns of each of the analyzed columns include
 * means 
-** contains the mean count of all of the barcodes in that cluster
+  * contains the mean count of all of the barcodes in that cluster
 * medians
-** contains the median count of all of the barcodes in that cluster
+  * contains the median count of all of the barcodes in that cluster
 * totalCollapsed 
-** the number of barcodes in the cluster
+  * the number of barcodes in the cluster
 * totalCounts
-** The aggregated counts for that cluster
+  * The aggregated counts for that cluster
 * centroid
 * centroidCounts
 * centroid inMapped
-** a boolean stating if the centroid is in the map
+  * a boolean stating if the centroid is in the map
+* collapsedBarcodes
+  * all the barcodes that were clustered to the centroid, (separated by commas)
+* collapsedInMapped
+  * a list of all the clustered barcodes (not the centroid) that are in the barcode map (separated by commas). If none of the collapsed barcodes are in the map then the value will be NULL
+* architecturesMatch
+  * If collapsedInMapped is NULL the value will be "Ignore". Otherwise it is a boolean value stating if all of the barcodes from collapsedInMapped map to the same architecture as the centroid.
 
 
 ## make_dna_and_rna_samples
