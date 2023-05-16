@@ -26,8 +26,17 @@ Loops through files that need to be joined and joins them. The joined files are 
 
 
 ## count_barcodes
+### input: fastqs_joined.txt
+### output: csv files in the `raw_counts/` directory
+### script: count_barcodes_SM.py
+Reads the first 24 nucleotides of each sequence in the fastq files to extract the barcodes. The barcodes are counted and recorded in the csv files.
 
 ## make_starcode_input
+### input: the csvs from count_barcodes, finalBarcodeMap.csv and fatqs_joined.txt
+The finalBarcodeMap.csv contains the barcodes mapped with each architecture 
+### output: sample{}_mapped.tsv 
+A tsv is created for each file. Each tsv has three columns, a barcode column, a count column (how many times did that barcode appear in the sample), and a boolean stating if that barcode is in the barcode map or not. 
+### script: pre_process_SM.R
 
 ## run_starcode
 
