@@ -37,10 +37,19 @@ The finalBarcodeMap.csv contains the barcodes mapped with each architecture
 ### output: sample{}_mapped.tsv 
 A tsv is created for each file. Each tsv has three columns, a barcode column, a count column (how many times did that barcode appear in the sample), and a boolean stating if that barcode is in the barcode map or not. 
 ### script: pre_process_SM.R
+Writes above tsv files and checks if each barcode is in the dictionary.
 
 ## run_starcode
-
+### input: sample{}_mapped.tsv
+files from make_starcode_input
+### output: sample{}_mapped_sc_out.tsv
+### starcode_SM.sh
+Runs starcode on all of the tsv files to cluster barcodes with a Levenshtein distance of 1. The columns of the TSV are; the centroid barcode, the cumulative counts of every barcode in the cluster, and the clustered barcodes (separated by commas)
+ 
 ## analyze_starcode
+### 
+### 
+### 
 
 ## make_dna_and_rna_samples
 
