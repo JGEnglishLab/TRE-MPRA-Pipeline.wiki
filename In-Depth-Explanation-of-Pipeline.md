@@ -47,9 +47,24 @@ files from make_starcode_input
 Runs starcode on all of the tsv files to cluster barcodes with a Levenshtein distance of 1. The columns of the TSV are; the centroid barcode, the cumulative counts of every barcode in the cluster, and the clustered barcodes (separated by commas)
  
 ## analyze_starcode
-### 
-### 
-### 
+### input: sample{}_mapped_sc_out.tsv
+### output: analyzed_out_sample{}_mapped_sc_out.tsv
+### script: analyze_star_code_SM.py
+Parses each of the starcode files. 
+The columns of each of the analyzed columns include
+* means 
+** contains the mean count of all of the barcodes in that cluster
+* medians
+** contains the median count of all of the barcodes in that cluster
+* totalCollapsed 
+** the number of barcodes in the cluster
+* totalCounts
+** The aggregated counts for that cluster
+* centroid
+* centroidCounts
+* centroid inMapped
+** a boolean stating if the centroid is in the map
+
 
 ## make_dna_and_rna_samples
 
