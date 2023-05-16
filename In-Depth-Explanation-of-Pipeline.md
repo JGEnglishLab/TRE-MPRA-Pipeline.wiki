@@ -73,6 +73,21 @@ The columns of each of the analyzed columns include
 
 
 ## make_dna_and_rna_samples
+### input: analyzed_out_sample{n3}_mapped_sc_out.tsv, metaData.csv and finalBarcodeMap.csv
+### output:
+* run_descriptive_stats/
+  * filtering_ratios.png
+  * type_ratios.png
+  * spike_in_stats.png
+  * dna_per_barcode.png
+  * pre_filtering_barcodes.csv
+  * spike_in_stats.csv
+* rna_dna_samples/
+  * all_data_filtered.csv
+  * dna_samples.csv
+  * rna_samples.csv
+### script: make_sample_files_SM.R
+
 
 ## make_mpra_input
 
