@@ -87,7 +87,13 @@ The columns of each of the analyzed columns include
   * dna_samples.csv
   * rna_samples.csv
 ### script: make_sample_files_SM.R
-
+Starts by taking all of the analyzed starcode output and assigning a "type" for each cluster. 
+* Cluster types
+  * Type 1 = The centroid is in the barcode map, and none of the clustered barcodes are in the barcode map.
+  * Type 1.2 = The centroid is in the barcode map, and one or more of the clustered barcodes are in the barcode map, but they all map to the same architecture.
+  * Type 2 = The centroid is not in the barcode map and neither are the clustered barcodes.
+  * Type 3 = The centroid is in the barcode map, and one or more of the clustered barcodes are in the barcode map, but they map to different architectures
+  * Type 4 = The centroid was not in the barcode map, and one or more of the clustered barcodes are in the barcode map.
 
 ## make_mpra_input
 
