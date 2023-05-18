@@ -95,6 +95,8 @@ Starts by taking all of the analyzed starcode output and assigning a "type" for 
   * Type 3 = The centroid is in the barcode map, and one or more of the clustered barcodes are in the barcode map, but they map to different architectures
   * Type 4 = The centroid was not in the barcode map, and one or more of the clustered barcodes are in the barcode map.
 
+Type 1 and type 1.2 a kept, the rest are filtered, and not used in the rest of the analysis. 
+
 ## make_mpra_input
 
 ## create_alphas
