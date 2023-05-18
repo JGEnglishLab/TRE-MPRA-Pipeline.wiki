@@ -4,7 +4,7 @@
 * The name may not incluc "_" or "/"
 * EXAMPLE "-r 19919"
 
-#### -p --path_to_fastq
+#### -f --path_to_fastq
 * Used to specify the path to the dirctory containing the fastq files for your run
 * The path may be absolute or direct
 * The fastq files inside the directory may be ".fq", ".fastq", ".fq.gz", or ".fastq.gz" files
