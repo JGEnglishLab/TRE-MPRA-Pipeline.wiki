@@ -57,7 +57,7 @@ It is ok if your file names do not follow all the same conventions.
 > However, _**it is very important to note**_, all of your fastq files must contain an `R` followed directly by a `1` or `2`. If they do not, TMP will not be able to detect your fastq files, as it automatically tries to look for paired files.
 
 ## run1.tsv
-This tsv contains all the sample numbers and sample names paired together. _***It is important to note***_ that your DNA sample numbers must be labeled as `DNA` even if there are multiple DNA samples. 
+This tsv contains all the sample numbers and sample names paired together. The sample names may not include "_" "/" or "|" characters. Additionally, the names may not include more than one consecutive space. _***It is important to note***_ that your DNA sample numbers must be labeled as `DNA` even if there are multiple DNA samples. 
 ```
 1	Serum Free
 2	Serum Free
@@ -172,8 +172,8 @@ After the first two columns, there will be one of each of the following columns 
 
 When you run TMP_comparative.py the results will be stored in the `multi_results` and `comparative_results` directories. Each comparison will create two output files. The first one contains the results of the comparison, the second contains a list of architectures that were not present in the comparison. 
 
-The file names for pairwise files will be in this format `{Basal Treatment}-{Basal Run}__{Stimulated Treatment}-{Stimulated Run}.csv`
-The file names for multivareate files will be in this format `{Treatment 1}-{Run 1}__{Treatment 2}-{Run 2}__{Treatment 3}-{Run 3}{...etc}.csv` 
+The file names for pairwise files will be in this format `{Basal Treatment}__{Basal Run}_vs_{Stimulated Treatment}__{Stimulated Run}.csv`
+The file names for multivareate files will be in this format `{Treatment 1}__{Run 1}_vs_{Treatment 2}__{Run 2}_vs_{Treatment 3}__{Run 3}{...etc}.csv` 
 
 The corresponding files that indicate which architectures were missing will be the same as the files above with but with `__missing_architectures.csv` as the end of the file name. 
 
