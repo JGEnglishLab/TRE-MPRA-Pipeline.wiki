@@ -17,6 +17,8 @@
 - The second column should correspond to treatment names
 - At least one DNA sample must be present for the pipeline to work. All DNA samples should simply be labeled as "DNA"
 - If you have multiple replicates of the same treatment they must be the same name
+- The sample names may not include "_" "/" or "|" characters 
+- The sample names may not include more than one consecutive space
 - Do not include a header for your tsv file
 - See example of TSV below
 
