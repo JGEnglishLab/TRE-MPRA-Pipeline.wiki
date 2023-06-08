@@ -37,5 +37,5 @@ id	treatment	run
 ```
 
 #### -n --n_workers
-- Used to specify the number of threads
+- Used to specify the number of threads used by MPRAnalyze
 - Default is 1
