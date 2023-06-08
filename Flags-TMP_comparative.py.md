@@ -1,5 +1,5 @@
 #### -p --pairwise_tsv
-- Used to specify a path to a tsv file containg pairwise comparisons
+- Used to specify a path to a tsv file containing pairwise comparisons
 - If this flag is left blank TMP_comparative.py will ask for user input to create the TSV
 - If you make your own tsv you must use this header 
 - `id	base_treatment	stim_treatment	base_run	stim_run`
