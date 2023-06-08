@@ -38,4 +38,4 @@ id	treatment	run
 
 #### -n --n_workers
 - Used to specify the number of threads
-- Default is 6
+- Default is 1
