@@ -12,6 +12,7 @@
 
 #### -t --path_to_treatment_tsv
 - Specify the path to the treatment TSV
+- The path can be absolute or direct
 - Treatment TSV is used to pair sample numbers with treatment names
 - The first column should correspond to sample numbers
 - The second column should correspond to treatment names
