@@ -41,7 +41,7 @@
 - Do not include a header for your tsv file
 - The first column corresponds to DNA sample numbers, the second column corresponds to RNA sample numbers
 - Each RNA sample must correspond to 1 and only 1 DNA sample
-- If you had a treatment TSV that looked like the one above (see -t) you would creat a DNA TSV like the one below
+- If you had a treatment TSV that looked like the one above (see -t) you would create a DNA TSV like the one below
 ```
 6   1
 6   2
@@ -74,3 +74,7 @@ ATGTTAGTGAGTGTGCGAAGTAGG
 #### -d --path_to_DNA_fastq
 - Sometimes you may not keep the DNA fastq files in the same location that your RNA fastq files
 - Use this flag to specify the path to the directory containing the fastq files for your DNA samples
+
+#### -n --n_workers
+- Takes an integer to specify the number of threads used by MPRAnalyze
+- Default is 1
