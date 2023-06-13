@@ -104,6 +104,7 @@ Starts by taking all of the analyzed starcode output and assigning a "type" for 
   * Type 4 = The centroid was not in the barcode map, and one or more of the clustered barcodes are in the barcode map.
 
 Type 1 and type 1.2 a kept, the rest are filtered, and not used in the rest of the analysis. 
+Then creates; all_data_filtered.csv, dna_samples.csv, rna_samples.csv which are used for creating MPRAnalyze input.
 
 ## make_mpra_input
 
