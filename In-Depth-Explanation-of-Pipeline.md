@@ -82,7 +82,7 @@ The columns of each of the analyzed columns include
   * type_ratios.png
   * spike_in_stats.png
   * dna_per_barcode.png
-  * pre_filtering_barcodes.csv
+  * pre_filtering_barcodes.csv\
 Contains
   * spike_in_stats.csv
 * rna_dna_samples/
