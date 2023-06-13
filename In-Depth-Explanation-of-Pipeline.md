@@ -78,13 +78,18 @@ The columns of each of the analyzed columns include
 ### input: analyzed_out_sample{n3}_mapped_sc_out.tsv, metaData.csv and finalBarcodeMap.csv
 ### output:
 * run_descriptive_stats/
-  * filtering_ratios.png
-  * type_ratios.png
-  * spike_in_stats.png
-  * dna_per_barcode.png
+  * filtering_ratios.png\
+Shows how many barcodes get filtered per sample.
+  * type_ratios.png\
+Shows the ratios of each type of cluster from starcode
+  * spike_in_stats.png\
+Shows the abundance of each spike-in. (If no spike-in file was provided it will be blank)
+  * dna_per_barcode.png\
+A histogram showing the number of DNA counts per barcode
   * pre_filtering_barcodes.csv\
-Contains
-  * spike_in_stats.csv
+Contains all of the barcodes before filtering out for type. Includes an RPM column
+  * spike_in_stats.csv\
+A csv containing general stats about the samples. Including some information on the spike-ins. (The spike in columns will be NA if no spike-in file was provided
 * rna_dna_samples/
   * all_data_filtered.csv
   * dna_samples.csv
