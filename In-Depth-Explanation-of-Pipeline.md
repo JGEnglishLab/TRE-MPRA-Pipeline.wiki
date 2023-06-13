@@ -75,7 +75,7 @@ The columns of each of the analyzed columns include
 
 
 ## make_dna_and_rna_samples
-### input: analyzed_out_sample{n3}_mapped_sc_out.tsv, metaData.csv and finalBarcodeMap.csv
+### input: analyzed_out_sample{}_mapped_sc_out.tsv, metaData.csv and finalBarcodeMap.csv
 ### output:
 * run_descriptive_stats/
   * filtering_ratios.png\
@@ -107,5 +107,21 @@ Type 1 and type 1.2 a kept, the rest are filtered, and not used in the rest of t
 Then creates; all_data_filtered.csv, dna_samples.csv, rna_samples.csv which are used for creating MPRAnalyze input.
 
 ## make_mpra_input
+### input: all_data_filtered.csv, dna_samples.csv, 
+### output: 
+* mpra_input/
+  * dna_depth.csv
+  * rna_counts.csv
+  * rna_depth_vals.csv
+  * dna_depth_vals.csv
+  * treatment_id.csv
+  * col_annotations.csv
+* metaData.csv
+### script: make_mpra_input_SM.R
+Creates the files needed to run MPRAnalyze
 
 ## create_alphas
+### input: output from make_mpra_input
+### output: {run_name}__empirical_results.csv
+### script: run_empirical_SM.R
+Runs MPRAnalyze to generate empirical results. 
