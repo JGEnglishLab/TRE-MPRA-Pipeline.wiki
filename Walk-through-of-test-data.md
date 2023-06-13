@@ -3,25 +3,26 @@ If you would like to run through TMP using some test data download and unzip the
 # Explanation of input files
 
 > test_data
-> > run1_dna
-> > > run1X42_220722_A00421_0459_AHH3JFDRX2_S42_L002_R1_001.fastq.gz
-> > > run1X42_220722_A00421_0459_AHH3JFDRX2_S42_L002_R2_001.fastq.gz
-> > > run1X42_220722_A00421_0459_AHH3JFDRX2_S42_L001_R1_001.fastq.gz
-> > > run1X42_220722_A00421_0459_AHH3JFDRX2_S42_L001_R2_001.fastq.gz\
-> > > etc.
+> > input
+> > > run1_dna
+> > > > run1X42_220722_A00421_0459_AHH3JFDRX2_S42_L002_R1_001.fastq.gz
+> > > > run1X42_220722_A00421_0459_AHH3JFDRX2_S42_L002_R2_001.fastq.gz
+> > > > run1X42_220722_A00421_0459_AHH3JFDRX2_S42_L001_R1_001.fastq.gz
+> > > > run1X42_220722_A00421_0459_AHH3JFDRX2_S42_L001_R2_001.fastq.gz\
+> > > > etc.
 > > 
-> > run1_rna
-> > > run1X1_220401_A00421_0429_AH3JCHDRX2_S1_L001_R1_001.fastq.gz\
-> > > run1X1_220401_A00421_0429_AH3JCHDRX2_S1_L002_R1_001.fastq.gz\
-> > > run1X8_220722_A00421_0459_AHH3JFDRX2_S8_L001_R1_001.fastq.gz\
-> > > run1X8_220722_A00421_0459_AHH3JFDRX2_S8_L001_R2_001.fastq.gz\
-> > > run1X8_220722_A00421_0459_AHH3JFDRX2_S8_L002_R1_001.fastq.gz\
-> > > run1X8_220722_A00421_0459_AHH3JFDRX2_S8_L002_R2_001.fastq.gz\
-> > > etc.
+> > > run1_rna
+> > > > run1X1_220401_A00421_0429_AH3JCHDRX2_S1_L001_R1_001.fastq.gz\
+> > > > run1X1_220401_A00421_0429_AH3JCHDRX2_S1_L002_R1_001.fastq.gz\
+> > > > run1X8_220722_A00421_0459_AHH3JFDRX2_S8_L001_R1_001.fastq.gz\
+> > > > run1X8_220722_A00421_0459_AHH3JFDRX2_S8_L001_R2_001.fastq.gz\
+> > > > run1X8_220722_A00421_0459_AHH3JFDRX2_S8_L002_R1_001.fastq.gz\
+> > > > run1X8_220722_A00421_0459_AHH3JFDRX2_S8_L002_R2_001.fastq.gz\
+> > > > etc.
 > > 
-> > spike-ins.txt\
-> > run1.tsv\
-> > run1_dna_map.tsv
+> > > spike-ins.txt\
+> > > run1.tsv\
+> > > run1_dna_map.tsv
 
 ## Fastq files in run1_rna and run1_dna
 
