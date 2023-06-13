@@ -43,8 +43,9 @@ Writes above tsv files and checks if each barcode is in the dictionary.
 ### input: sample{}_mapped.tsv
 files from make_starcode_input
 ### output: sample{}_mapped_sc_out.tsv
+The columns of the TSV are; the centroid barcode, the cumulative counts of every barcode in the cluster, and the clustered barcodes (separated by commas)
 ### starcode_SM.sh
-Runs starcode on all of the tsv files to cluster barcodes with a Levenshtein distance of 1. The columns of the TSV are; the centroid barcode, the cumulative counts of every barcode in the cluster, and the clustered barcodes (separated by commas)
+Runs starcode on all of the tsv files to cluster barcodes with a Levenshtein distance of 1. 
  
 ## analyze_starcode
 ### input: sample{}_mapped_sc_out.tsv
@@ -62,6 +63,7 @@ The columns of each of the analyzed columns include
   * The aggregated counts for that cluster
 * centroid
 * centroidCounts
+  * The count for the centroid
 * centroid inMapped
   * a boolean stating if the centroid is in the map
 * collapsedBarcodes
@@ -69,7 +71,7 @@ The columns of each of the analyzed columns include
 * collapsedInMapped
   * a list of all the clustered barcodes (not the centroid) that are in the barcode map (separated by commas). If none of the collapsed barcodes are in the map then the value will be NULL
 * architecturesMatch
-  * If collapsedInMapped is NULL the value will be "Ignore". Otherwise it is a boolean value stating if all of the barcodes from collapsedInMapped map to the same architecture as the centroid.
+  * If collapsedInMapped is NULL the value will be "Ignore". Otherwise, it is a boolean value stating if all of the barcodes from collapsedInMapped map to the same architecture as the centroid.
 
 
 ## make_dna_and_rna_samples
@@ -81,6 +83,7 @@ The columns of each of the analyzed columns include
   * spike_in_stats.png
   * dna_per_barcode.png
   * pre_filtering_barcodes.csv
+Contains
   * spike_in_stats.csv
 * rna_dna_samples/
   * all_data_filtered.csv
