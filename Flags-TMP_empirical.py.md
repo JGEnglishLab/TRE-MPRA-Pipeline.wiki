@@ -8,7 +8,7 @@
 * Used to specify the path to the dirctory containing the fastq files for your run
 * The path may be absolute or direct
 * The fastq files inside the directory may be ".fq", ".fastq", ".fq.gz", or ".fastq.gz" files
-* EXAMPLE "-r ../sequence_data/19919_fq_files"
+* EXAMPLE "-f ../sequence_data/19919_fq_files"
 
 #### -t --path_to_treatment_tsv
 - Specify the path to the treatment TSV
@@ -54,7 +54,7 @@
 #### -sr --sample_number_regex
 - Used to specify a regex to detect sample numbers from fastq file names
 - By default, and number directly following "S" will be counted as the sample number.
-- If your file names looked like this 19919X42_220722_A00421_0459_AHH3JFDRX2_S42_L001_R2_001.fastq.gz
+- If your file names looked like this 19919X42_S42_L001_R2_001.fastq.gz
 - The default would call this file name to be sample number 42
 - If your file names looked like this 19919_R1_L001_sample_number_42.fastq.gz
 - You would put " -sr sample_number_" to automatically detect the 42 as the sample number 
