@@ -53,11 +53,13 @@ undetermined.fq
 - The path can be absolute or direct
 - DNA TSV is only required if more than one DNA sample is present in treatment TSV
 - The DNA TSV is used to specify which DNA samples correspond to which RNA samples
-- Do not include a header for your tsv file
+- The DNA TSV must include this header
+  - `DNA_sample_number\tRNA_sample_number`
 - The first column corresponds to DNA sample numbers, the second column corresponds to RNA sample numbers
 - Each RNA sample must correspond to 1 and only 1 DNA sample
 - If you had a treatment TSV that looked like the one above (see -t) you would create a DNA TSV like the one below
 ```
+DNA_sample_number    RNA_sample_number
 6   1
 6   2
 6   3
