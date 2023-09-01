@@ -18,6 +18,8 @@ TMP has a few dependencies required to run. If you do not want to download these
     * tidyverse
     * dplyr
     * testit
+    * png
+    * ggplot
     * stringr
     * BiocParallel
     * MPRAnalyze
