@@ -179,7 +179,9 @@ The columns of `{run_name}__empirical_results.csv` will be the following
   * The number of RNA barcodes associated with this architecture and treatment
 
 ### /run_stats/
+The run_stats/ directory contains several files with information about the run. In order to understand most of these files, you need to understand the Starcode clustering step we take as a part of pre-processing the data. We use Starcode to cluster all of the barcode sequences for a given sample. We do this so that barcode counts that would be ignored due to sequencing error can still be attributed to a real barcode.
 
+After running Starcode we categorize the clusters into 1 of 5 types
 ## TMP_comparative.py output
 
 When you run TMP_comparative.py the results will be stored in the `multi_results` and `comparative_results` directories. Each comparison will create two output files. The first one contains the results of the comparison, the second contains a list of architectures that were not present in the comparison. 
