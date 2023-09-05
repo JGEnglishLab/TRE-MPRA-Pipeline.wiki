@@ -55,9 +55,11 @@ These two files would not be paired because even though they are read1 and read2
 
 It is ok if your file names do not follow all the same conventions.
 > In summary 
->  * yo
+>  * A file that contains an "R" or "r" followed directly by a 1 will be treated as a "Read 1" or "Forward read"
+>  * A file that contains an "R" or "r" followed directly by a 2 will be treated as a "Read 2" or "Reverse read"
+>  * "Read 1" and "Read 2" files will automatically be paired if the only difference in the file name is the number following the "R" or "r"
+>  * If a "Read 2" file doesn't have a corresponding "Read 1" file, it will be ignored
 
-> However, _**it is very important to note**_, if you have a read 2 file without a corresponding read 1, that file will be ignored. 
 
 ## run1.tsv
 This tsv contains all the sample numbers and sample names paired together. The sample names may not include "_" "/" or "|" characters. Additionally, the names may not include more than one consecutive space. _***It is important to note***_ that your DNA sample numbers must be labeled as `DNA` even if there are multiple DNA samples. 
