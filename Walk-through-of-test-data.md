@@ -55,7 +55,7 @@ These two files would not be paired because even though they are read1 and read2
 
 It is ok if your file names do not follow all the same conventions.
 > In summary 
-  * yo
+>  * yo
 
 > However, _**it is very important to note**_, if you have a read 2 file without a corresponding read 1, that file will be ignored. 
 
