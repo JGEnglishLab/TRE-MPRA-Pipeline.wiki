@@ -178,6 +178,7 @@ The columns of `{run_name}__empirical_results.csv` will be the following
 * `RNA_barcodes_{treat name}`
   * The number of RNA barcodes associated with this architecture and treatment
 
+### /run_stats/
 
 ## TMP_comparative.py output
 
