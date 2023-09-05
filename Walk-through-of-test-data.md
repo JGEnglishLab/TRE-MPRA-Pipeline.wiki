@@ -74,7 +74,7 @@ This tsv contains all the sample numbers and sample names paired together. The s
 43	DNA
 ```
 ## run1_dna_map.tsv
-This tsv is only needed if multiple DNA samples are present. It is used to map which DNA samples correspond to which RNA samples. In this example, DNA sample 42 corresponds to RNA sample 8. Sample 43, corresponds to the remaining. In the tsv, the first column contains the DNA sample numbers, and the second column contains the corresponding RNA sample numbers. 
+This tsv is only needed if multiple DNA samples are present. It is used to map which DNA samples correspond to which RNA samples. In this example, DNA sample 42 corresponds to RNA sample 8. Sample 43, corresponds to the remaining RNA samples. In the tsv, the first column contains the DNA sample numbers, and the second column contains the corresponding RNA sample numbers. 
 ```
 DNA_sample_number	RNA_sample_number
 43	1
@@ -131,10 +131,10 @@ id	treatment	run
 ***********************************
 Now, enter the pairwise comparisons that you want to make
 Enter the numbers corresponding to the treatments you want to compare
-The first treatment entered will be the base, the second with be the stimulated condition
-Seperate the two numbers with a comma e.g. "1,2"
+The first treatment entered will be the basal treatment, the second will be the stimulated treatment
+Separate the two numbers with a comma e.g. "1,2"
 Enter "done" when finished
-Enter "menu" to see list again
+Enter "menu" to see the list of treatments again
 
 
 Enter pairwise comparison starting with basal treatment e.g. "1,3" (Type "done" after entering all comparisons):
@@ -143,7 +143,7 @@ So in this case, if you wanted to compare Serum Free against FBS (with Serum Fre
 
 You will see a similar prompt if you choose to also create multivariate comparisons interactively. 
 
-If you create your comparisons interactively, they will automatically start running as soon as you finish entering them. Additionally, your comparisons multivariate and pairwise comparisons will be automatically stored in the `entered_multi_comparisons/` and `entered_pairwise_comparisons/` for your convenience in remembering which comparisons you have run.
+If you create your comparisons manually, they will automatically start running as soon as you finish entering them. Additionally, your comparisons multivariate and pairwise comparisons will be automatically stored in the `entered_multi_comparisons/` and `entered_pairwise_comparisons/` for your convenience in remembering which comparisons you have run.
 
 If you created the tsv comparisons beforehand, like with pairwise_comparisons.tsv and multi_comparisons.tsv, you can run TMP_comparative.py with flags to point to the comparison tsvs. The command would look like this.
 
@@ -158,7 +158,7 @@ Once you run TMP_comparative.py the output files will be written to the `multi_r
 
 Each time you TMP_emperical.py a new directory will be created in the `runs/` directory. The name of the new directory will be the name of the run, which can be specified with the `-r` flag. This new directory will contain intermediate files used for the pipeline and output files. Most of these files will be described in depth in the [in-depth explanation of the pipeline](https://github.com/JGEnglishLab/TRE-MPRA-Pipeline/wiki/In-Depth-Explanation-of-Pipeline). The main output is the `{run_name}__empirical_results.csv` file. 
 
-The first two columns of `{run_name}__empirical_results.csv` will be the following
+The columns of `{run_name}__empirical_results.csv` will be the following
 * `architecture` 
   * The name of the architecture
   * Architecture names follow this pattern
@@ -166,13 +166,13 @@ The first two columns of `{run_name}__empirical_results.csv` will be the followi
   * For example ALX3-1:224, 1, set1, minCMV
 * `controls`
   * A boolean stating if the architecture is a negative control or not.
-
-After the first two columns, there will be one of each of the following columns for each of the treatments of your run.
 * `mad.score_{treatment name}`
 * `pval.empirical_{treatment name}`
 * `pval.mad_{treatment name}`
 * `pval.zscore_{treatment name}`
 * `zscore_{treat name}`
+* `n_DNA_barcodes_{treat name}`
+* `n_RNA_barcodes_{treat name}`
 
 ## TMP_comparative.py output
 
