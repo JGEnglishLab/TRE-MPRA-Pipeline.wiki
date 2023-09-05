@@ -171,18 +171,18 @@ The columns of `{run_name}__empirical_results.csv` will be the following
 * `pval.mad_{treatment name}`
 * `pval.zscore_{treatment name}`
 * `zscore_{treat name}`
-* `n_DNA_barcodes_{treat name}`
-* `n_RNA_barcodes_{treat name}`
+* `DNA_barcodes_{treat name}`
+  * The number of DNA barcodes associated with this architecture and treatment
+* `RNA_barcodes_{treat name}`
+  * The number of RNA barcodes associated with this architecture and treatment
+
 
 ## TMP_comparative.py output
 
 When you run TMP_comparative.py the results will be stored in the `multi_results` and `comparative_results` directories. Each comparison will create two output files. The first one contains the results of the comparison, the second contains a list of architectures that were not present in the comparison. 
 
 The file names for pairwise files will be in this format `{Basal Treatment}__{Basal Run}_vs_{Stimulated Treatment}__{Stimulated Run}.csv`
-The file names for multivareate files will be in this format `{Treatment 1}__{Run 1}_vs_{Treatment 2}__{Run 2}_vs_{Treatment 3}__{Run 3}{...etc}.csv` 
-
-The corresponding files that indicate which architectures were missing will be the same as the files above with but with `__missing_architectures.csv` as the end of the file name. 
-
+The file names for multivariate files will be in this format `{Treatment 1}__{Run 1}_vs_{Treatment 2}__{Run 2}_vs_{Treatment 3}__{Run 3}{...etc}.csv` 
 
 The columns of the pairwise results will be the following
 * `statistic`
@@ -193,6 +193,10 @@ The columns of the pairwise results will be the following
 * `df.rna.full`
 * `df.rna.red`
 * `logFC`
+* `DNA_barcodes_{treat name}`
+  * The number of DNA barcodes associated with this architecture and treatment
+* `RNA_barcodes_{treat name}`
+  * The number of RNA barcodes associated with this architecture and treatment
 * `architecture` 
   * The name of the architecture
   * Architecture names follow this pattern
