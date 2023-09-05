@@ -182,6 +182,19 @@ The columns of `{run_name}__empirical_results.csv` will be the following
 The run_stats/ directory contains several files with information about the run. In order to understand most of these files, you need to understand the Starcode clustering step we take as a part of pre-processing the data. We use Starcode to cluster all of the barcode sequences for a given sample. We do this so that barcode counts that would be ignored due to sequencing error can still be attributed to a real barcode.
 
 After running Starcode we categorize the clusters into 1 of 5 types
+
+* Type 1 = The centroid is in the barcode map, and none of the clustered barcodes are in the barcode map.
+* Type 1.2 = The centroid is in the barcode map, and one or more of the clustered barcodes are in the barcode map, but they all map to the same architecture.
+* Type 2 = The centroid is not in the barcode map and neither are the clustered barcodes.
+* Type 3 = The centroid is in the barcode map, and one or more of the clustered barcodes are in the barcode map, but they map to different architectures
+* Type 4 = The centroid was not in the barcode map, and one or more of the clustered barcodes are in the barcode map.
+
+Type 1 and 1.2 are kept the rest are filtered. 
+
+#### /run_stats/prefilter_data.csv
+This
+
+
 ## TMP_comparative.py output
 
 When you run TMP_comparative.py the results will be stored in the `multi_results` and `comparative_results` directories. Each comparison will create two output files. The first one contains the results of the comparison, the second contains a list of architectures that were not present in the comparison. 
