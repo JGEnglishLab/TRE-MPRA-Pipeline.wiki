@@ -76,6 +76,7 @@ This tsv contains all the sample numbers and sample names paired together. The s
 ## run1_dna_map.tsv
 This tsv is only needed if multiple DNA samples are present. It is used to map which DNA samples correspond to which RNA samples. In this example, DNA sample 42 corresponds to RNA sample 8. Sample 43, corresponds to the remaining. In the tsv, the first column contains the DNA sample numbers, and the second column contains the corresponding RNA sample numbers. 
 ```
+DNA_sample_number	RNA_sample_number
 43	1
 43	2
 43	3
