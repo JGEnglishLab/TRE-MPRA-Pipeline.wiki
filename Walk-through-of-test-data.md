@@ -43,7 +43,7 @@ Here is an in-depth explanation of these file names
 
 In the bolded section of each name, you can see the sample number, (`S1` or `S8`) the lane number (`L001` or `L002`), and the read number (`R1` or `R2`). The first two files are single-end reads because they are both read 1 (`R1`) and they don't have a corresponding read 2 (`R2`) file. The last two files are paired-end because they are from the exact same except for their read number. 
 
-This is how TMP detects paired-end files. If every character in the file name is the same except for a `1` and `2` following and `R` they will be paired. For example, 
+This is how TMP detects paired-end files. If every character in the file name is the same except for a `1` and `2` following an `R` they will be paired. For example, 
 
 `run1X8_220722_A00421_0459_AHH3JFDRX2_S8_L001_R`**`1`**`_001.fastq.gz`\
 `run1X8_220722_A00421_0459_AHH3JFDRX2_S8_L001_R`**`2`**`_001.fastq.gz`\
@@ -55,7 +55,7 @@ These two files would not be paired because even though they are read1 and read2
 
 It is ok if your file names do not follow all the same conventions.
 
-> However, _**it is very important to note**_, all of your fastq files must contain an `R` followed directly by a `1` or `2`. If they do not, TMP will not be able to detect your fastq files, as it automatically tries to look for paired files.
+> However, _**it is very important to note**_, if you have a read 2 file without a corresponding read 1, that file will be ignored. 
 
 ## run1.tsv
 This tsv contains all the sample numbers and sample names paired together. The sample names may not include "_" "/" or "|" characters. Additionally, the names may not include more than one consecutive space. _***It is important to note***_ that your DNA sample numbers must be labeled as `DNA` even if there are multiple DNA samples. 
