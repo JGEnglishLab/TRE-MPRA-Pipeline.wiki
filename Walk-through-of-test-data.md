@@ -191,8 +191,67 @@ After running Starcode we categorize the clusters into 1 of 5 types
 
 Type 1 and 1.2 are kept the rest are filtered. 
 
-#### /run_stats/prefilter_data.csv
-This
+#### /run_stats/pre_filter_data.csv
+This file contains all the barcode information before filtering for type 1 and 1.2 clusters.
+
+Each row of this file is a cluster from Starcode
+
+The columns will be as follows
+* sample_number
+* norm
+  * Used for calculating the rpm
+* mean_cluster_count
+  * The median barcode count for every barcode in the cluster
+* median_cluster_count
+  * The mean barcode count for every barcode in the cluster
+* total_clustered
+  * The number of barcodes in the cluster
+* total_counts
+  * The sum of all the barcode counts in the cluster
+* centroid
+  * The centroid barcode
+* centroid_counts
+  * The barcode count of the centroid barcode
+* centroid_in_map
+  * A boolean stating if the centroid barcode is found in the barcode map
+* clustered_barcodes
+  * All of the barcodes that clustered to the centroid (comma separated)
+* clustered_in_map
+  * All of the barcodes that clustered to the centroid that are in the barcode map (comma separated)
+  * Will be NULL if none are in the barcode map
+* architectures_match
+  * A boolean or NULL value.
+  * True means the barcodes from clustered_in_map map to the same architecture as the centroid
+  * False means the barcodes from clustered_in_map map to different architectures as the centroid
+  * NULL means the centroid wasn't in the barcode map
+* type
+  * Cluster type (1, 1.2, 2, 3, 4) see above.
+* collapse_stat
+  * centroid_counts/total_clustered
+* treatment
+* rpm
+  * reads per million
+* architecture
+  * Architecture names follow this pattern
+  * {TRE_name}-{TRE_variant_number}:{a unique id}, {Period}, {Spacer}, {Promoter}
+  * For example ALX3-1:224, 1, set1, minCMV
+* class
+  * Candidate, spacer, scramble or Promega
+
+#### /run_stats/run_summary.csv
+Contains information about the run including the total number of reads and barcodes for each sample, the number of reads and barcodes that weren't filtered, and information about spike-in counts if provided.
+
+#### /run_stats/filtering_ratios.png
+Shows the ratio of reads that are filtered vs. not for each sample.
+
+#### /run_stats/type_ratios.png
+Shows the number of reads that fit into each of the 5 clustering categories. 
+
+#### /run_stats/dna_per_barcode.png
+Shows a histogram of the number of DNA counts per barcode (post-filtering)
+
+#### /run_stats/spike_in_stats.png
+Shows relative ratios of spike-ins if provided
 
 
 ## TMP_comparative.py output
