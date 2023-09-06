@@ -9,8 +9,8 @@ The general workflow of TMP is as follows. For each of your runs, you will run T
 
 [Here are instructions for setting up TMP and required dependencies](https://github.com/JGEnglishLab/TMP/wiki/Set-up)
 
-We recommend running the test data to make sure you have set everything up correctly. See the following [walk-through](https://github.com/JGEnglishLab/TRE-MPRA-Pipeline/wiki/Walk-through-of-test-data) for details.
+We recommend running the test data to make sure you have set everything up correctly. See the following [walk-through](https://github.com/JGEnglishLab/TRE-MPRA-Pipeline/wiki/Walk-through-of-test-data) for details and information about the input and output files.
 
-Here you can find an [in depth explanation of the pipeline](https://github.com/JGEnglishLab/TRE-MPRA-Pipeline/wiki/In-Depth-Explanation-of-Pipeline), [and explanation of the flags](https://github.com/JGEnglishLab/TMP/wiki/Flags) 
+Here you can find an, [explanation of the flags](https://github.com/JGEnglishLab/TMP/wiki/Flags) 
 
 
