@@ -65,8 +65,8 @@ It is ok if your file names do not follow all the same conventions.
 This tsv pairs the sample numbers and treatment names. The only two columns that are required are the `sample_number` and `short_name`. The other columns are optional and will not do anything unless you plan to use it in a downstream analysis. We (The English Lab) will use the optional columns in our data visualization.
 
 Every number in the sample_number column must be unique.
-The short names may not contain any of the following characters #%&{}\<>*?/ $'!":@+`|=,
-The other columns may not include commas (,)
+\The short names may not contain any of the following characters #%&{}\<>*?/ $'!":@+`|=,
+\The other columns may not include commas (,)
 
 >_***It is important to note***_ that your DNA sample numbers must be labeled as `DNA` even if there are multiple DNA samples. 
 ```
