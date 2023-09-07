@@ -62,16 +62,19 @@ It is ok if your file names do not follow all the same conventions.
 
 
 ## run1.tsv
-This tsv contains all the sample numbers and sample names paired together. The sample names may not include "_" "/" or "|" characters. Additionally, the names may not include more than one consecutive space. _***It is important to note***_ that your DNA sample numbers must be labeled as `DNA` even if there are multiple DNA samples. 
+This tsv pairs the sample numbers and treatment names. The only two columns that are required are the `sample_number` and `short_name`. The other columns are optional and will not do anything unless you plan to use it in a downstream analysis. We (The English Lab) will use the optional columns data visualization.
+
+>_***It is important to note***_ that your DNA sample numbers must be labeled as `DNA` even if there are multiple DNA samples. 
 ```
-1	Serum Free
-2	Serum Free
-3	Serum Free
-5	FBS
-6	FBS
-8	Dexamethasone
-42	DNA
-43	DNA
+sample_number	short_name	long_name	concentration	time	cell_type
+1	SF	Serum Free	350 (pg/uL)	6 (hours)	HEK
+2	SF	Serum Free	350 (pg/uL)	6 (hours)	HEK
+3	SF	Serum Free	350 (pg/uL)	6 (hours)	HEK
+5	FBS	Fetal Bovine Serum	450 (pg/uL)	6 (hours)	HEK
+6	FBS	Fetal Bovine Serum	450 (pg/uL)	6 (hours)	HEK
+8	Dex	Dexamethasone	300 (pg/uL)	6 (hours)	HEK
+42	DNA	DNA	NA	NA	HEK
+43	DNA	DNA	NA	NA	HEK
 ```
 ## run1_dna_map.tsv
 This tsv is only needed if multiple DNA samples are present. It is used to map which DNA samples correspond to which RNA samples. In this example, DNA sample 42 corresponds to RNA sample 8. Sample 43, corresponds to the remaining RNA samples. In the tsv, the first column contains the DNA sample numbers, and the second column contains the corresponding RNA sample numbers. 
