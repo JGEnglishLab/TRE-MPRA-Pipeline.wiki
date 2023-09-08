@@ -66,7 +66,7 @@ This tsv pairs the sample numbers and treatment names. The only two columns that
 
 Every number in the sample_number column must be unique.
 
-The short names may not contain any of the following characters #%&{}\<>*?/\ $'!":@+`|=,
+The short names may not contain any of the following characters #_%&{}\<>*?/\ $'!":@+`|=,
 
 The other columns may not include commas (,)
 
