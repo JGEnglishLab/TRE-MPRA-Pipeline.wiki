@@ -165,7 +165,7 @@ Once you run TMP_comparative.py the output files will be written to the `multi_r
 
 Each time you TMP_empirical.py a new directory will be created in the `runs/` directory. The name of the new directory will be the name of the run, which can be specified with the `-r` flag. This new directory will contain intermediate files used for the pipeline and output files. The main output is the `{run_name}__empirical_results.csv` file. 
 
-### run_name__empirical_results.csv
+### {run_name}__empirical_results.csv
 
 The columns of `{run_name}__empirical_results.csv` will be the following
 * `architecture` 
