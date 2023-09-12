@@ -14,10 +14,9 @@
 - "short_name" column may not include any of the following characters ```#_%&{}<>*?/\$'!":@+`|=,``` or spaces
 - The other columns are optional and won't change anything about the analysis.
   - We are using them in a downstream data visualization. If you don't plan on doing something like this you don't need to add those columns.
+- No commas are allowed anywhere in the TSV
 - At least one DNA sample must be present for the pipeline to work. All DNA samples should simply be labeled as "DNA"
 - If you have multiple replicates of the same treatment they must be the same name
-- The sample names may not include "_" "/" or "|" characters 
-- The sample names may not include more than one consecutive space
 - See example of TSV below
 
 ```
