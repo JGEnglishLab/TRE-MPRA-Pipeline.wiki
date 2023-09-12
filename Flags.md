@@ -109,12 +109,15 @@ ATGTTAGTGAGTGTGCGAAGTAGG
 ### -r
 * Used to specify the name of the run
 * The same string you enter here will be seen in the /runs directory
-* The name may not incluc "_" or "/"
+* The name may not include any of the following characters ```#_%&{}<>*?/\$'!":@+`|=,``` or spaces
+
+- e.g. "-r 19919"
 
 ### -n 
 - Takes an integer to specify the number of threads to be used by MPRAnalyze
 - Default = 1
-- e.g. "-n 40"
+- Note, if you provide too many this could cause the analysis to crash
+- e.g. "-n 5"
 
 ### --sudo
 - Set this flag if you need to sudo permission to run docker 
