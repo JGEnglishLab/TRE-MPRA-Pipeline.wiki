@@ -110,9 +110,9 @@ id	base_treatment	stim_treatment	base_run	stim_run
 2	Serum Free	Dexamethasone	run1	run1
 ```
 
-# Running TMP_emperical.py
+# Running TMP_empirical.py
 
-To run TMP_emperical.py start by making sure that you have all the [dependencies](https://github.com/JGEnglishLab/TMP/wiki/Set-up) installed and the conda environment activated.
+To run TMP_empirical.py start by making sure that you have all the [dependencies](https://github.com/JGEnglishLab/TMP/wiki/Set-up) installed and the conda environment activated.
 
 `python TMP_empirical.py -r run1 -f test_data/input/run1_rna -d test_data/input/run1_dna -t test_data/input/run1.tsv -dt test_data/input/run1_dna_map.tsv`
 
@@ -124,7 +124,7 @@ When this command is run, a new directory named `run1/` will be created in the `
 
 # Running TMP_comparative.py
 
-When running TMP_comparative.py you can either create the tsv files yourself ahead of time, or TMP_comparative.py will prompt you to create them interactively. Either way, you must wait for TMP_emperical.py to finish before using TMP_comparative.py.
+When running TMP_comparative.py you can either create the tsv files yourself ahead of time, or TMP_comparative.py will prompt you to create them interactively. Either way, you must wait for TMP_empirical.py to finish before using TMP_comparative.py.
 
 If you decide to enter the comparisons manually, you will be given a prompt like this for creating pairwise comparisons.
 
@@ -161,9 +161,9 @@ Once you run TMP_comparative.py the output files will be written to the `multi_r
 
 # Explanation of output files
 
-## TMP_emperical.py output
+## TMP_empirical.py output
 
-Each time you TMP_emperical.py a new directory will be created in the `runs/` directory. The name of the new directory will be the name of the run, which can be specified with the `-r` flag. This new directory will contain intermediate files used for the pipeline and output files. The main output is the `{run_name}__empirical_results.csv` file. 
+Each time you TMP_empirical.py a new directory will be created in the `runs/` directory. The name of the new directory will be the name of the run, which can be specified with the `-r` flag. This new directory will contain intermediate files used for the pipeline and output files. The main output is the `{run_name}__empirical_results.csv` file. 
 
 ### run_name__empirical_results.csv
 
