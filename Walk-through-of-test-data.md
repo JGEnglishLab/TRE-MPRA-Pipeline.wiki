@@ -1,5 +1,3 @@
-If you would like to run through TMP using some test data download and unzip the test_data.gz file.
-
 # Explanation of input files
 
 > test_data
