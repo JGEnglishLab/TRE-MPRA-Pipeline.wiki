@@ -70,7 +70,7 @@ The other columns may not include commas (,)
 
 >_***It is important to note***_ that your DNA sample numbers must be labeled as `DNA` even if there are multiple DNA samples. 
 ```
-sample_number	short_name	long_name	concentration	time	cell_type
+sample_number	treatment	long_name	concentration	time	cell_type
 1	SF	Serum Free	350 (pg/uL)	6 (hours)	HEK
 2	SF	Serum Free	350 (pg/uL)	6 (hours)	HEK
 3	SF	Serum Free	350 (pg/uL)	6 (hours)	HEK
@@ -184,6 +184,9 @@ The columns of `{run_name}__empirical_results.csv` will be the following
   * The number of DNA barcodes associated with this architecture and treatment
 * `RNA_barcodes_{treat name}`
   * The number of RNA barcodes associated with this architecture and treatment
+
+### {run_name}__meta_data.csv
+* This is used for keeping track of information about the run. We use it for our data visualization.
 
 ### /run_stats/
 The run_stats/ directory contains several files with information about the run. In order to understand most of these files, you need to understand the Starcode clustering step we take as a part of pre-processing the data. We use Starcode to cluster all of the barcode sequences for a given sample. We do this so that barcode counts that would be ignored due to sequencing error can still be attributed to a real barcode.
