@@ -10,13 +10,12 @@
 - Takes a path to the treatment TSV
 - The path may be absolute or direct
 - Treatment TSV is used to pair sample numbers with treatment names
-- The first column should correspond to sample numbers
-- The second column should correspond to treatment names
+- The TSV must contain a "sample_number" column that contains integers and a "short_name" column that has the treatment names
+- "short_name" column may not include any of the following characters `#_%&{}<>*?/\ $'!":@+`|=,` or spaces
 - At least one DNA sample must be present for the pipeline to work. All DNA samples should simply be labeled as "DNA"
 - If you have multiple replicates of the same treatment they must be the same name
 - The sample names may not include "_" "/" or "|" characters 
 - The sample names may not include more than one consecutive space
-- Do not include a header for your tsv file
 - See example of TSV below
 
 ```
