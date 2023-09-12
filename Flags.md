@@ -12,6 +12,8 @@
 - Treatment TSV is used to pair sample numbers with treatment names
 - The TSV must contain a "sample_number" column that contains integers and a "short_name" column that has the treatment names
 - "short_name" column may not include any of the following characters ```#_%&{}<>*?/\$'!":@+`|=,``` or spaces
+- The other columns are optional and won't change anything about the analysis.
+  - We are using them in a downstream data visualization. If you don't plan on doing something like this you don't need to add those columns.
 - At least one DNA sample must be present for the pipeline to work. All DNA samples should simply be labeled as "DNA"
 - If you have multiple replicates of the same treatment they must be the same name
 - The sample names may not include "_" "/" or "|" characters 
@@ -19,14 +21,15 @@
 - See example of TSV below
 
 ```
-1   Serum Free
-2   Serum Free
-3   Serum Free
-4   ATP
-5   Forskolin
-6   DNA
-7   DNA
-8   DNA
+sample_number   short_name   long_name   cell_type   time   concentration
+1   SF   Serum Free   HEK   6 (hours)   Blank
+2   SF   Serum Free   HEK   6 (hours)   Blank
+3   SF   Serum Free   HEK   6 (hours)   Blank
+4   ATP   ATP   HEK   6 (hours)   3 uM
+5   Forsk   Forskolin   6 (hours)   4 uM
+6   DNA   DNA   NA   NA   NA
+7   DNA   DNA   NA   NA   NA
+8   DNA   DNA   NA   NA   NA
 ```
 
 - e.g. "-t ../19919_treatments.tsv
