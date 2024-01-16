@@ -142,7 +142,7 @@ id	base_treatment	stim_treatment	base_run	stim_run
 ```
 
 - e.g. "-p ../pairwise_comparisons.tsv"
-
+<!--- 
 ### -m 
 - Takes a path to a tsv file containing multivariate comparisons
 - The path can be absolute or direct
@@ -167,6 +167,7 @@ id	treatment	run
 ```
 
 - e.g. "-m ../multi_comparisons.tsv"
+--->
 
 ### -n
 - Takes an integer to specify the number of threads to be used by MPRAnalyze
