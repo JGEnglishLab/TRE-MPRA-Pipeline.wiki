@@ -91,7 +91,7 @@ DNA_sample_number	RNA_sample_number
 43	6
 42	8
 ```
-
+<!--- 
 ## multi_comparisons.tsv
 This tsv is used to specify the multivariate comparisons for TMP_comparative.py. In this case, there is only one multivariate comparison, Dexamethasone vs. Serum Free vs. FBS. If we had more multivariate comparisons that we wanted to make, we would add them to the tsv with a new id.
 ```
@@ -100,6 +100,7 @@ id	treatment	run
 1	Serum Free	run1
 1	FBS	run1
 ```
+--->
 
 ## pairwise_comparisons.tsv
 This tsv is used to specify the pairwise comparisons for TMP_comparative.py. 
@@ -124,7 +125,7 @@ When this command is run, a new directory named `run1/` will be created in the `
 
 # Running TMP_comparative.py
 
-When running TMP_comparative.py you can either create the tsv files yourself ahead of time, or TMP_comparative.py will prompt you to create them interactively. Either way, you must wait for TMP_empirical.py to finish before using TMP_comparative.py.
+When running TMP_comparative.py you can either create the tsv file yourself ahead of time, or TMP_comparative.py will prompt you to create them interactively. Either way, you must wait for TMP_empirical.py to finish before using TMP_comparative.py.
 
 If you decide to enter the comparisons manually, you will be given a prompt like this for creating pairwise comparisons.
 
@@ -148,15 +149,14 @@ Enter pairwise comparison starting with basal treatment e.g. "1,3" (Type "done" 
 ```
 So in this case, if you wanted to compare Serum Free against FBS (with Serum Free as the baseline) you would enter `2,3`. Once you are done entering comparisons you would enter `done`.
 
-You will see a similar prompt if you choose to also create multivariate comparisons interactively. 
 
-If you create your comparisons manually, they will automatically start running as soon as you finish entering them. Additionally, your comparisons multivariate and pairwise comparisons will be automatically stored in the `entered_multi_comparisons/` and `entered_pairwise_comparisons/` for your convenience in remembering which comparisons you have run.
+If you create your comparisons manually, they will automatically start running as soon as you finish entering them. Additionally, your pairwise comparisons will be automatically stored in the `entered_pairwise_comparisons/` directory for your convenience in remembering which comparisons you have run.
 
-If you created the tsv comparisons beforehand, like with pairwise_comparisons.tsv and multi_comparisons.tsv, you can run TMP_comparative.py with flags to point to the comparison tsvs. The command would look like this.
+If you created the tsv comparisons beforehand, like with pairwise_comparisons.tsv, you can run TMP_comparative.py with flags to point to the comparison tsvs. The command would look like this.
 
-`python TMP_comparative.py -p test_data/input/pairwise_comparisons.tsv -m test_data/input/multi_comparisons.tsv`
+`python TMP_comparative.py -p test_data/input/pairwise_comparisons.tsv`
 
-Once you run TMP_comparative.py the output files will be written to the `multi_results/` and `pairwise_results/` directories.
+Once you run TMP_comparative.py the output files will be written to the `pairwise_results/` directory.
  
 
 # Explanation of output files
@@ -290,20 +290,6 @@ The columns of the pairwise results will be the following
   * {TRE_name}-{TRE_variant_number}:{a unique id}, {Period}, {Spacer}, {Promoter}
   * For example ALX3-1:224, 1, set1, minCMV
 
-
-The columns of the multivariate results will be the following
-* `statistic`
-* `pval`
-* `fdr`
-* `df.test`
-* `df.dna`
-* `df.rna.full`
-* `df.rna.red`
-* `architecture` 
-  * The name of the architecture
-  * Architecture names follow this pattern
-  * {TRE_name}-{TRE_variant_number}:{a unique id}, {Period}, {Spacer}, {Promoter}
-  * For example ALX3-1:224, 1, set1, minCMV
 
 
 
