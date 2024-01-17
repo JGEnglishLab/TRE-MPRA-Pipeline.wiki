@@ -119,9 +119,6 @@ ATGTTAGTGAGTGTGCGAAGTAGG
 - Note, if you provide too many this could cause the analysis to crash
 - e.g. "-n 5"
 
-### --sudo
-- Set this flag if you need to sudo permission to run docker 
-
 
 # TMP_comparative.py flags
 ### -p  
