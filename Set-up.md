@@ -2,7 +2,7 @@
 ## Set Up
 
 ### Required Dependencies
-TMP has a few dependencies required to run. If you do not want to download these software, we are currenltly working on a docker container that will include all of the needed dependencies.
+TMP has a few dependencies required to run. If you do not want to download these software, we highly recommend using the docker image we've created that will include all of the needed dependencies. Follow the link to this [github](https://github.com/JGEnglishLab/TRE-MPRA-pipeline-docker) for instructions on how to download and run the docker image.
 
 
 * [Miniconda](https://docs.conda.io/en/latest/miniconda.html)
