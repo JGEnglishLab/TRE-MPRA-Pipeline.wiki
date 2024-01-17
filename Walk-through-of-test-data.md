@@ -173,6 +173,8 @@ The columns of `{run_name}__empirical_results.csv` will be the following
   * Architecture names follow this pattern
   * {TRE_name}-{TRE_variant_number}:{a unique id}, {Period}, {Spacer}, {Promoter}
   * For example ALX3-1:224, 1, set1, minCMV
+* `statistic_{treatment name}`
+  * The alpha value. Essentially the transcription rate.
 * `controls`
   * A boolean stating if the architecture is a negative control or not.
 * `mad.score_{treatment name}`
