@@ -132,7 +132,7 @@ ATGTTAGTGAGTGTGCGAAGTAGG
 
 ```
 id	base_treatment	stim_treatment	base_run	stim_run
-1	Serum-Free	Marin-1	19664	20250
+1	SF	Marin-1	19664	20250
 2	ADRB2-2	ADRB2-5	20250	20250
 3	Marin-1	ADRB2-5	20250	20250
 4	FBS	Marin-1	19664	20250
