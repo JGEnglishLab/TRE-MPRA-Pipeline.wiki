@@ -127,6 +127,7 @@ ATGTTAGTGAGTGTGCGAAGTAGG
 - If this flag is left blank TMP_comparative.py will ask for user input to create the TSV
 - If you make your own tsv you must use this header 
 - `id	base_treatment	stim_treatment	base_run	stim_run`
+- The treatment columns should match the treatment column from the treatment.tsv (-t for TMP_empirical.py)
 - The id column should just contain a unique integer for each row
 - See example below
 
