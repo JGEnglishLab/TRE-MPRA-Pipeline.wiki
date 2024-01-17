@@ -103,12 +103,12 @@ id	treatment	run
 --->
 
 ## pairwise_comparisons.tsv
-This tsv is used to specify the pairwise comparisons for TMP_comparative.py. 
+This tsv is used to specify the pairwise comparisons for TMP_comparative.py. The treatment names should correspond to the treatment column of the the input tsv (run1.tsv) 
 
 ```
 id	base_treatment	stim_treatment	base_run	stim_run
-1	Serum Free	FBS	run1	run1
-2	Serum Free	Dexamethasone	run1	run1
+1	SF	FBS	run1	run1
+2	SF	Dex	run1	run1
 ```
 
 # Running TMP_empirical.py
