@@ -16,7 +16,7 @@
   - We are using them in a downstream data visualization. If you don't plan on doing something like this you don't need to add those columns.
 - No commas are allowed anywhere in the TSV
 - At least one DNA sample must be present for the pipeline to work. All DNA samples should simply be labeled as "DNA"
-- If you have multiple replicates of the same treatment they must be the same name
+- If you have multiple replicates of the same treatment they must be the same treatment name
 - See example of TSV below
 
 ```
